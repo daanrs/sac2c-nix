@@ -18,7 +18,7 @@
 }@inputs:
 let
   # git describe --tags --abbrev=4
-  version = "1.3-603-g9aff";
+  version = "1.3-627-g9b47f";
 
   pname = "sac2c-stdlib";
 
@@ -29,8 +29,8 @@ let
     # using a tag here causes an error because of the interaction with
     # fetchsubmodules. I'm probably just doing something incorrectly. See also
     # https://github.com/NixOS/nixpkgs/issues/26302
-    rev = "9afffd46db51fd6877048f34fbd6c5a5de5eede5";
-    hash = "sha256-eS12tKLuttmSmvmvPVsZdH0+E7QMQcYS3rGQtSUDeG4=";
+    rev = "9b47ff8a3f82fa5e08647aec6d84b2a919929efd";
+    hash = "sha256-xzw7W6zfIoaIdtYpjIQ0+eJ7uvL8UiI4w6o5ktcMBNw=";
   };
 
   stdenv = throw "Use effectiveStdenv instead";
